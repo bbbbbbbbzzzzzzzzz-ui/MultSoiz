@@ -1,0 +1,324 @@
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1898899/09fba87d-9493-44ea-959f-821643c6b540/800x", Двенадцать месяцев
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/12_mesyacev.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/b7f76994-6c58-47e4-a787-7a3210b0fa58/300x450", Чиполлино
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/chipollino.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1898899/99e20d57-bbcc-4006-8193-f5eaabdd63d6/300x450", Жил-был пес
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/gil_byl_pes.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/neznayka_na_lune_1.jpg" ,   Незнайка на Луне. Часть 1
+#EXTGRP:mult
+https://mults.info/mp4/neznayka_na_lune_1.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/neznayka_na_lune_2.jpg" ,   Незнайка на Луне. Часть 2
+#EXTGRP:mult
+https://mults.info/mp4/neznayka_na_lune_2.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/neznayka_na_lune_3.jpg" ,   Незнайка на Луне. Часть 3
+#EXTGRP:mult
+https://mults.info/mp4/neznayka_na_lune_3.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/neznayka_uchitsa.jpg" ,   Незнайка учится
+#EXTGRP:mult
+https://mults.info/mp4/neznayka_uchitsa.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/neznayka_i_barrabass.jpg" ,   Незнайка и Баррабасс
+#EXTGRP:mult
+https://mults.info/mp4/neznayka_i_barrabass.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/alesha_popovich_i_tugarin_zmey.jpg" ,  Алеша Попович и Тугарин Змей
+#EXTGRP:mult
+https://mults.info/mp4/alesha_popovich_i_tugarin_zmey.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/dobrynya_nikitich_i_zmey_gorynych.jpg" ,  Добрыня Никитич и Змей Горыныч
+#EXTGRP:mult
+https://mults.info/mp4/dobrynya_nikitich_i_zmey_gorynych.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/ilya_muromets_i_solovey_razboynik.jpg" ,  Илья Муромец и Соловей-Разбойник
+#EXTGRP:mult
+https://mults.info/mp4/ilya_muromets_i_solovey_razboynik.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/tri_bogatyrya_i_shamahanskaya_tsaritsa.jpg" ,  Три Богатыря и Шамаханская Царица
+#EXTGRP:mult
+https://mults.info/mp4/tri_bogatyrya_i_shamahanskaya_tsaritsa.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/tri_bogatyrya_na_dalnih_beregah.jpg" ,  Три богатыря на дальних берегах
+#EXTGRP:mult
+https://mults.info/mp4/tri_bogatyrya_na_dalnih_beregah.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/tri_bogatyrya_hod_konem.jpg" ,  Ход конем
+#EXTGRP:mult
+https://mults.info/mp4/tri_bogatyrya_hod_konem.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/tolko_dlya_vzroslyh_1.jpg " ,  Мультфильм "Только для взрослых (выпуск 1)"
+#EXTGRP:mult
+https://mults.info/mp4/tolko_dlya_vzroslyh_1.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/tolko_dlya_vzroslyh_3.jpg" ,  Мультфильм "Только для взрослых (выпуск 3)"
+#EXTGRP:mult
+https://mults.info/mp4/tolko_dlya_vzroslyh_3.mp4
+#EXTINF:-1 group-title="mult" tvg-logo="https://mults.info/screen/devochka_dura.jpg" ,  Мультфильм "Девочка дура"
+#EXTGRP:mult
+https://mults.info/mp4/devochka_dura.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/1ea6db40-397c-4836-a069-7f21226ef6c6/300x450", Цветик-семицветик
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/cvetik_semicvetik.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/f61e276b-a8a3-427d-8e69-5f71491e8b9c/300x450", Снеговик-почтовик
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/snegovik_pochtovik.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/7f6b5d0c-1cba-47a7-8848-fbe28b4850c6/300x450", Грибок-теремок
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/gribok_teremok.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/60420dc5-95c0-4e31-b06b-0521006b39d0/300x450", Дядя Миша
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/dyadya_misha.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/5a69e795-3f4d-4a7b-8749-4f8ef5ff9659/300x450", Когда зажигаются елки
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/kogda_zazhigajutsja_elki.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/f26aacc6-ed38-47d0-bde1-05a1b0ae00c8/300x450", Кот-рыболов
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/kot_rybolov.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/7d678da2-fbda-4ee5-b4a2-dafb737727e5/300x450", Кто получит приз?
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/kto_poluchit_priz.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/945b680e-164e-4dd5-93b8-1946af23ef34/300x450", Хвосты
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/khvosti.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/0364fd91-34fc-498d-926b-540795329953/300x450", Разные колеса
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/raznye_kolesa.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/7601a773-e8aa-479f-a449-8ad5193fb6a9/300x450", Раз два - дружно!
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/raz_dva_druzhno.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/ca125565-6d54-4b27-98ef-d73b20800249/300x450", Про бегемота который боялся прививок
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/pro_begemota_kotoryj_boyalsya_privivok.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/839ab0fd-30a9-4336-8358-bb053c7ff83c/300x450", Мойдодыр
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/mojdodyr.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/3255501c-db04-465f-85f4-113f887cfad8/300x450", Алеша Попович и Тугарин Змей
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/alesha_popovich_i_tugarin_zmey.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/fce1ca5c-e005-4561-a992-b78f90347b34/300x450", Зимняя сказка
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/zimnia_skazka.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/b1645b1b-ceed-4524-ab17-ff2c0246f6dd/300x450", Кошкин дом
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/koshkin_dom_ris.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1777765/566fc769-b448-4715-9ab5-5736a64176de/300x450", Дед Мороз и лето
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/ded_moroz_i_leto.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/6a188b5e-dcc6-41f5-a240-2e11d9980cd9/300x450", Щелкунчик
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/schelkunchik.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/5955b7d2-6f58-4334-b7e8-b90b45d4bbfc/300x450", По дороге с облаками
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/tigrenok1.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1777765/004b0cdb-2fc7-4e46-8d73-14167269b3e8/300x450", Падал прошлогодний снег
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/padal_proshlogodnij_sneg.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/3e4f1291-da68-431b-92d9-2ac3296566d7/300x450", Жихарка
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/zhiharka.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/f09e860e-5470-4c6c-aa47-9878d9d74de1/300x450", Подарок для слона
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/tigrenok2.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1900788/0268dd00-458c-4fe8-83b0-fefabef63afe/300x450", Лягушка-путешественница
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/ljagushka_puteshestvennitsa.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/f612db44-21d3-41df-8b78-a35d8edfd84c/300x450", Летучий корабль
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/letuchiy_korabl.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1898899/d6dec50e-8a1d-4b68-8441-d288d91b38f7/300x450", Аленький цветочек
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/alenkij_tsvetochek.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/dd60ac09-ad83-43a3-8be6-90d2a1c678d7/300x450", Конек-Горбунок
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/konek_gorbunok.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/61dd536c-595a-4e5a-ac04-933c3b8cc5dd/300x450", Крошка Енот
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/kroshka_enot.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/08dc34c2-d6b2-4973-bdbe-01745be58e2b/300x450", В стране невыученных уроков
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/v_strane_nevyuchennyx_urokov.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1900788/89c34c0c-ebc7-4532-b605-bceeae304fa7/300x450", Клад
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/tigrenok3.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/c1850c37-1fda-4ab1-be25-aa86372a0e31/300x450", Мама для мамонтенка
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/mama_dla_mamontenka.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/0bdb407a-5a4a-4875-b790-45f8eb1a679f/300x450", Песенка мышонка
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/pesenka_myshonka.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/1a7a8f0e-7b33-497a-a0b0-c2a9e4153f34/300x450", Вовка в тридевятом царстве
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/vovka_v_tridev_tsarstve.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/0f59f082-1bee-4cde-94f4-6f48a6f206ee/300x450", Гуси-лебеди
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/gusi_lebedi.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/f9b4e4f9-920b-45cf-9ecf-adf3b1936ca6/300x450", Кот и Лиса
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/kot_i_lisa.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/6edf850a-19ea-4c25-8d74-d218eca3bd4a/300x450", Трое из Простоквашино
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/troe_iz_prostokvashino.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/23b79e0e-64d3-4b57-8638-d7d7ded55814/300x450", Каникулы в Простоквашино
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/kanikuly_v_prostokvashino.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/9b6cd3e3-7ba2-4fbb-a268-3c8cad291eb5/300x450", Зима в Простоквашино
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/zima_v_prostokvashino.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/60df6a0e-0a55-4667-863a-47c49d852c13/300x450", Волшебное кольцо
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/volshebnoe_kolzo.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/b69186f7-fca3-44ad-b891-0d59265100fd/300x450", Как львенок и черепаха пели песню
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/kak_lvenok_i_cherepaha_peli_pesnyu.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/b4872e51-bcbd-44f7-af20-f7a14307657c/300x450", Заколдованный мальчик
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/zakoldovanny_malchik.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/9aff7b28-8e3c-4262-880a-370017c76cfa/300x450", Стрекоза и муравей
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/strekoza_i_muravey.mp4
+#EXTINF:0 tvg-logo="https://static.onlinemultfilmy.ru/img/kto-pasetsya-na-lugu.jpg", Кто пасется на лугу
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/chernih.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/5b7b2d53-dc49-4e27-a733-5e9c5eadde6a/300x450", Волк и семеро козлят
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/volk_i_semero_kozljat.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/31ca6b87-f617-424b-8193-9083dd93d611/300x450", Буревестник
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/burevestnik.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/e8366604-ff23-4fa6-90b6-c71b3e5fbc41/300x450", Удивительная бочка
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/udivitelnaia_bochka.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/34ae4dc4-c610-40d6-a966-a3723e0a64ff/300x450", Моя жизнь
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/my_life.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/c3d0f5af-5d0d-4626-928e-70270e468edd/300x450", Большой Ух
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/bolshoi_uh.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/bff4b63e-5976-435f-a263-78d960c2f992/300x450", Пластилиновая ворона
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/plaistilinovaja_vorona.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1898899/b0549208-c863-404f-9f6b-2b90a28e15e9/300x450", Птичка Тари
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/taribird.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/61cc3fec-4b54-4fa8-982b-ca66c5ff3a3a/300x450", Нехочуха
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/nehochuha.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/c7253034-bb6d-409a-bdeb-24ae1878121c/300x450", Ежик в тумане
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/ezhik_v_tumane.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1777765/217a7f6b-298f-4d43-8607-bc4bda298711/300x450", Пес в сапогах
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/pes_v_sapogah.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/caaa599a-b06e-4abe-97a3-50f2b3697432/300x450", Крокодил Гена
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/krokodil_gena.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/be0e0abc-e084-44ff-b345-0032b20c62bd/300x450", Чебурашка
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/cheburashka.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/ebb5e1fd-507f-45ef-a659-178d021c7ddc/300x450", Шапокляк
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/shapoklyak.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/b06a2d43-b87d-431b-a694-ffb5de277250/300x450", Чебурашка идет в школу
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/cheburashka_idet_v_shkolu.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/4486362/ec476fbd-848e-454d-8d0e-cf05613ab13b/300x450", 38 попугаев
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/38_popugaev.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/bd1c495f-a7a8-4cfd-9c6d-1a18b1bbbfd8/300x450", А вдруг получится!
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/38_a_vdrug_poluchitsya.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/1c5351cc-332d-4b1b-ab96-bf904af5ccf8/300x450", Бабушка удава
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/38_babushka_udava.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/41c249dd-b5ea-4c32-85ed-fd3abf11f493/300x450", Великое закрытие
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/38_velikoe_zakrytie.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/d7b3f577-d7d6-491d-ab33-b8fb10a7ba9a/300x450", Завтра будет завтра
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/38_zavtra_budet_zavtra.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/edb4a11c-56a2-4055-af44-d1c1d39f2171/300x450", Зарядка для хвоста
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/38_zaraydka_dlya_hvosta.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/b12c1f1a-63ee-4673-ae71-d5c35bd3cdd9/300x450", Как лечить удава
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/38_kak_lechit_udava.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/4cdd1303-6287-4701-9e29-2241ac91c017/300x450", Куда идет слоненок
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/38_kuda_idet_slonenok.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/7e569d06-766f-4080-a500-15ed4df4fed8/300x450", Ненаглядное пособие
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/38_nenaglyadnoe_posobie.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/fb99d860-7a44-4e64-a9e9-81a89e1c3c36/300x450", Привет мартышке
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/38_privet_martyshke.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/d8cf9725-c27b-47de-9d65-67b5277c11ed/300x450", Бременские музыканты
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/bremenskie_muzykanty.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/aacc7a28-7533-477e-b6e2-92d858a7688c/300x450", Новые бременские
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/novye_bremenskie.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1898899/ee69647f-ea25-444f-84c8-6879b6d994c0/300x450", По следам бременских музыкантов
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/po_sledam_bremenskih_muzykantov.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/88148dc2-9a1b-4fd5-8425-ce42b26d7744/300x450", Просто так!
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/prosto_tak.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/50e07a56-aeb5-475e-98bd-6ae9f2514440/300x450", Терем-теремок
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/terem_teremok.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/6143d458-0296-41e4-b9ff-9f783c2c3960/300x450", Шайбу! Шайбу!!
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/shaibu.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/7b48e7ae-00c0-4192-a2a0-d496e82d8c10/300x450", Метеор на ринге
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/meteor_na_ringe.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1900788/bd213f66-b0bb-43af-b6b3-02d64ce9aa3c/300x450", В гостях у лета
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/v_gostyah_u_leta.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/1fd9af9b-a64c-469e-b932-1de4dc9ccdd3/300x450", Матч-реванш
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/match_revansh.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/8b662c1d-261b-42af-b073-4a0c6a637747/300x450", Необыкновенный матч
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/neobyknovennyi_match.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1900788/7c248cf0-fc2b-4a11-aa31-f94b4841021c/300x450", Приходи на каток
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/prihodi_na_katok.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1900788/25d8ddd4-0c09-4f37-bc1f-ab2adf29651c/300x450", Снежные дорожки
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/shezhnye_dorozhki.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/3814a525-cc4f-4c2d-b5df-d60368dc6f7f/300x450", Старые знакомые
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/starye_znakomye.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/74359a3d-773f-4e94-ad49-0a6dad8c7b5b/300x450", Талант и поклонники
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/talant_i_poklonniki.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/483d282c-8035-46f2-b1d7-1aadf73b096e/300x450", Футбольные звезды
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/futbolnye_zvezdy.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/cfcb357c-96f5-4733-bfab-22c2a0b79bcc/300x450", Умная собачка Соня 1
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/umnaja_sobachka_sonja_1.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/cfcb357c-96f5-4733-bfab-22c2a0b79bcc/300x450", Умная собачка Соня 2
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/umnaja_sobachka_sonja_2.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/d19e86fa-d216-4286-8add-8c38c3a63bfc/300x450", Бобик в гостях у Барбоса
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/bobik_v_gostjah_u_barbosa.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/3e4e89a3-e201-42fe-afe0-a1cc4a4cd6a9/300x450", Кто ж такие птички
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/kto_zh_takie_ptichki.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/e1e1112f-e305-43f4-a4eb-18ce42b97365/300x450", Катерок
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/katerok.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/d72f7723-0cf0-4596-bc61-dff56681ecdc/300x450", Осьминожки
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/osminozhki.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/cf67bb1d-ac8a-410d-8d49-e782b309fbc6/300x450", Умка ищет друга
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/umka_ishet_druga.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/f139b383-9bb4-43a1-8222-dba8298c30ff/300x450", Умка
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/umka.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1777765/1078d338-d9f2-4140-aa30-7dc35c58f266/300x450", Вот какой рассеянный
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/vot_kakoy_rassejanny.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1898899/9f077fcc-f730-4f61-841b-e948cdd31f4b/300x450", Осторожно обезьянки!
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/ostorozhno_obezyanki.mp4
+#EXTINF:0 tvg-logo="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/d77b2bc4-2fce-497b-9153-78e3eb9c5235/300x450", Гирлянда из малышей
+#EXTGRP:СОЮЗМУЛЬТФИЛЬМ
+https://mults.info/mp4/girlya
